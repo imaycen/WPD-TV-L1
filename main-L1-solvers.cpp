@@ -1,7 +1,7 @@
 //*************************************************************************
 //
 // Programa unificado que implementa el modelo variacional TV-L1 para
-// restauración de fase envuelta utilizando Variación Total ANISOTRÓPICA.
+// restauración de fase envuelta utilizando Variación Total
 //
 // Métodos numéricos incluidos:
 //   1. Descenso de Gradiente Explícito (Anisotrópico)
